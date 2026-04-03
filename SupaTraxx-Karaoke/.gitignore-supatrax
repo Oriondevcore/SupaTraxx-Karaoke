@@ -1,0 +1,67 @@
+# Build Artifacts
+build/
+dist/
+*.o
+*.a
+*.so
+*.dylib
+*.dll
+*.exe
+*.app
+
+# Qt Generated Files
+moc_*.cpp
+qrc_*.cpp
+ui_*.h
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.pro.user
+
+# Environment & Secrets
+.env
+.env.local
+.env.*.local
+secrets/
+config/secrets*
+*.pem
+*.key
+*.crt
+
+# Logs & Temp
+logs/
+*.log
+tmp/
+temp/
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+backups/
+
+# OS
+Thumbs.db
+.DS_Store
+.AppleDouble
+
+# Node (if any)
+node_modules/
+npm-debug.log
+package-lock.json
+
+# Python (if any)
+__pycache__/
+*.py[cod]
+venv/
+env/
+
+# CMake
+CMakeUserPresets.json
+CMakeCache.txt
+cmake_install.cmake

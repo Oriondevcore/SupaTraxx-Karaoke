@@ -1,0 +1,746 @@
+Folder PATH listing
+Volume serial number is F81B-0654
+C:.
+¦   .env.example
+¦   .gitattributes
+¦   .gitignore
+¦   .gitignore-supatrax
+¦   .gitmodules
+¦   .lgtm.yml
+¦   .travis.yml
+¦   appicon.rc
+¦   CMakeLists.txt
+¦   CODE_OF_CONDUCT.md
+¦   DEVLOG.md
+¦   directory_structure.txt
+¦   Dockerfile.debian
+¦   Dockerfile.fedora
+¦   LICENSE
+¦   PUSH_TO_GITHUB.md
+¦   README-SUPATRAX.md
+¦   README.md
+¦   SETUP.md
+¦   
++---.github
+¦   ¦   dependabot.yml
+¦   ¦   FUNDING.yml
+¦   ¦   
+¦   +---workflows
+¦           auto-update-versions-from-tag.yml
+¦           build-windows.yml
+¦           codeql-analysis.yml
+¦           linux-testbuild.yml
+¦           macos-build.yml
+¦           macos-test.yml
+¦           windows-builds.yml
+¦           windows-test.yml
+¦           
++---cd
+¦       cscrt.7z
+¦       openkj32.iss
+¦       openkj64.iss
+¦       
++---cmake
+¦       CPM.cmake
+¦       
++---debian
+¦       changelog
+¦       
++---macos
+¦       openkj.plist
+¦       
++---rpm
+¦       openkj.spec
+¦       
++---src
+¦   ¦   .gitignore
+¦   ¦   appicon.aps
+¦   ¦   appicon.rc
+¦   ¦   audiofader.cpp
+¦   ¦   audiofader.h
+¦   ¦   audiorecorder.cpp
+¦   ¦   audiorecorder.h
+¦   ¦   bmdbdialog.cpp
+¦   ¦   bmdbdialog.h
+¦   ¦   bmdbdialog.ui
+¦   ¦   bmdbupdatethread.cpp
+¦   ¦   bmdbupdatethread.h
+¦   ¦   customlineedit.cpp
+¦   ¦   customlineedit.h
+¦   ¦   custompattern.cpp
+¦   ¦   custompattern.h
+¦   ¦   dbupdater.cpp
+¦   ¦   dbupdater.h
+¦   ¦   directorymonitor.cpp
+¦   ¦   directorymonitor.h
+¦   ¦   dlgaddsinger.cpp
+¦   ¦   dlgaddsinger.h
+¦   ¦   dlgaddsinger.ui
+¦   ¦   dlgaddsong.cpp
+¦   ¦   dlgaddsong.h
+¦   ¦   dlgaddsong.ui
+¦   ¦   dlgbookcreator.cpp
+¦   ¦   dlgbookcreator.h
+¦   ¦   dlgbookcreator.ui
+¦   ¦   dlgcdg.cpp
+¦   ¦   dlgcdg.h
+¦   ¦   dlgcdg.ui
+¦   ¦   dlgcustompatterns.cpp
+¦   ¦   dlgcustompatterns.h
+¦   ¦   dlgcustompatterns.ui
+¦   ¦   dlgdatabase.cpp
+¦   ¦   dlgdatabase.h
+¦   ¦   dlgdatabase.ui
+¦   ¦   dlgdbupdate.cpp
+¦   ¦   dlgdbupdate.h
+¦   ¦   dlgdbupdate.ui
+¦   ¦   dlgeditsong.cpp
+¦   ¦   dlgeditsong.h
+¦   ¦   dlgeditsong.ui
+¦   ¦   dlgeq.cpp
+¦   ¦   dlgeq.h
+¦   ¦   dlgeq.ui
+¦   ¦   dlgkeychange.cpp
+¦   ¦   dlgkeychange.h
+¦   ¦   dlgkeychange.ui
+¦   ¦   dlgpassword.cpp
+¦   ¦   dlgpassword.h
+¦   ¦   dlgpassword.ui
+¦   ¦   dlgpurchaseprogress.cpp
+¦   ¦   dlgpurchaseprogress.h
+¦   ¦   dlgpurchaseprogress.ui
+¦   ¦   dlgregularexport.cpp
+¦   ¦   dlgregularexport.h
+¦   ¦   dlgregularexport.ui
+¦   ¦   dlgregularimport.cpp
+¦   ¦   dlgregularimport.h
+¦   ¦   dlgregularimport.ui
+¦   ¦   dlgregularsingers.cpp
+¦   ¦   dlgregularsingers.h
+¦   ¦   dlgregularsingers.ui
+¦   ¦   dlgrequests.cpp
+¦   ¦   dlgrequests.h
+¦   ¦   dlgrequests.ui
+¦   ¦   dlgsetpassword.cpp
+¦   ¦   dlgsetpassword.h
+¦   ¦   dlgsetpassword.ui
+¦   ¦   dlgsettings.cpp
+¦   ¦   dlgsettings.h
+¦   ¦   dlgsettings.ui
+¦   ¦   dlgsongshop.cpp
+¦   ¦   dlgsongshop.h
+¦   ¦   dlgsongshop.ui
+¦   ¦   dlgsongshoppurchase.cpp
+¦   ¦   dlgsongshoppurchase.h
+¦   ¦   dlgsongshoppurchase.ui
+¦   ¦   dlgvideopreview.cpp
+¦   ¦   dlgvideopreview.h
+¦   ¦   dlgvideopreview.ui
+¦   ¦   durationlazyupdater.cpp
+¦   ¦   durationlazyupdater.h
+¦   ¦   idledetect.cpp
+¦   ¦   idledetect.h
+¦   ¦   karaokefileinfo.cpp
+¦   ¦   karaokefileinfo.h
+¦   ¦   karaokefilepatternresolver.cpp
+¦   ¦   karaokefilepatternresolver.h
+¦   ¦   LICENSE
+¦   ¦   main.cpp
+¦   ¦   mainwindow.cpp
+¦   ¦   mainwindow.h
+¦   ¦   mainwindow.ui
+¦   ¦   mediabackend.cpp
+¦   ¦   mediabackend.h
+¦   ¦   mzarchive.cpp
+¦   ¦   mzarchive.h
+¦   ¦   okarchive.cpp
+¦   ¦   okarchive.h
+¦   ¦   okjsongbookapi.cpp
+¦   ¦   okjsongbookapi.h
+¦   ¦   okjtypes.cpp
+¦   ¦   okjtypes.h
+¦   ¦   okjutil.h
+¦   ¦   okjversion.h
+¦   ¦   org.openkj.OpenKJ.desktop
+¦   ¦   org.openkj.OpenKJ.metainfo.xml
+¦   ¦   pre-commit
+¦   ¦   resource.h
+¦   ¦   resources.qrc
+¦   ¦   settings.cpp
+¦   ¦   settings.h
+¦   ¦   simplecrypt.cpp
+¦   ¦   simplecrypt.h
+¦   ¦   softwarerendervideosink.cpp
+¦   ¦   softwarerendervideosink.h
+¦   ¦   songshop.cpp
+¦   ¦   songshop.h
+¦   ¦   soundfxbutton.cpp
+¦   ¦   soundfxbutton.h
+¦   ¦   tagreader.cpp
+¦   ¦   tagreader.h
+¦   ¦   tickernew.cpp
+¦   ¦   tickernew.h
+¦   ¦   updatechecker.cpp
+¦   ¦   updatechecker.h
+¦   ¦   videodisplay.cpp
+¦   ¦   videodisplay.h
+¦   ¦   volslider.cpp
+¦   ¦   volslider.h
+¦   ¦   
+¦   +---3rdparty
+¦   ¦   +---spdlog
+¦   +---cdg
+¦   ¦       cdgappsrc.cpp
+¦   ¦       cdgappsrc.h
+¦   ¦       cdgfilereader.cpp
+¦   ¦       cdgfilereader.h
+¦   ¦       cdgimageframe.cpp
+¦   ¦       cdgimageframe.h
+¦   ¦       libCDG.h
+¦   ¦       LICENSE
+¦   ¦       
+¦   +---gstreamer
+¦   ¦       gstreamerhelper.cpp
+¦   ¦       gstreamerhelper.h
+¦   ¦       
+¦   +---Icons
+¦   ¦   ¦   greencircle.svg
+¦   ¦   ¦   okjicon.ico
+¦   ¦   ¦   okjicon.svg
+¦   ¦   ¦   okjlogo.svg
+¦   ¦   ¦   OpenKJ.icns
+¦   ¦   ¦   org.openkj.OpenKJ.svg
+¦   ¦   ¦   splash.png
+¦   ¦   ¦   yellowcircle.svg
+¦   ¦   ¦   
+¦   ¦   +---okjbreeze
+¦   ¦   ¦   ¦   index.theme
+¦   ¦   ¦   ¦   
+¦   ¦   ¦   +---actions
+¦   ¦   ¦   ¦   +---16
+¦   ¦   ¦   ¦   ¦       dialog-align-and-distribute.svg
+¦   ¦   ¦   ¦   ¦       dialog-cancel.svg
+¦   ¦   ¦   ¦   ¦       dialog-close.svg
+¦   ¦   ¦   ¦   ¦       dialog-fill-and-stroke.svg
+¦   ¦   ¦   ¦   ¦       dialog-filters.svg
+¦   ¦   ¦   ¦   ¦       dialog-icon-preview.svg
+¦   ¦   ¦   ¦   ¦       dialog-input-devices.svg
+¦   ¦   ¦   ¦   ¦       dialog-layers.svg
+¦   ¦   ¦   ¦   ¦       dialog-memory.svg
+¦   ¦   ¦   ¦   ¦       dialog-messages.svg
+¦   ¦   ¦   ¦   ¦       dialog-object-properties.svg
+¦   ¦   ¦   ¦   ¦       dialog-ok-apply.svg
+¦   ¦   ¦   ¦   ¦       dialog-ok.svg
+¦   ¦   ¦   ¦   ¦       dialog-rows-and-columns.svg
+¦   ¦   ¦   ¦   ¦       dialog-scripts.svg
+¦   ¦   ¦   ¦   ¦       dialog-text-and-font.svg
+¦   ¦   ¦   ¦   ¦       dialog-tile-clones.svg
+¦   ¦   ¦   ¦   ¦       dialog-transform.svg
+¦   ¦   ¦   ¦   ¦       dialog-xml-editor.svg
+¦   ¦   ¦   ¦   ¦       edit-clear-all.svg
+¦   ¦   ¦   ¦   ¦       edit-clear.svg
+¦   ¦   ¦   ¦   ¦       edit-delete.svg
+¦   ¦   ¦   ¦   ¦       edit-find.svg
+¦   ¦   ¦   ¦   ¦       go-bottom.svg
+¦   ¦   ¦   ¦   ¦       go-down.svg
+¦   ¦   ¦   ¦   ¦       go-top.svg
+¦   ¦   ¦   ¦   ¦       go-up.svg
+¦   ¦   ¦   ¦   ¦       im-user-online.svg
+¦   ¦   ¦   ¦   ¦       im-user.svg
+¦   ¦   ¦   ¦   ¦       list-add-user.svg
+¦   ¦   ¦   ¦   ¦       media-playback-pause.svg
+¦   ¦   ¦   ¦   ¦       media-playback-start.svg
+¦   ¦   ¦   ¦   ¦       media-playback-stop.svg
+¦   ¦   ¦   ¦   ¦       player-volume.svg
+¦   ¦   ¦   ¦   ¦       user-others.svg
+¦   ¦   ¦   ¦   ¦       view-refresh.svg
+¦   ¦   ¦   ¦   ¦       
+¦   ¦   ¦   ¦   +---22
+¦   ¦   ¦   ¦   ¦       dialog-cancel.svg
+¦   ¦   ¦   ¦   ¦       dialog-close.svg
+¦   ¦   ¦   ¦   ¦       dialog-input-devices.svg
+¦   ¦   ¦   ¦   ¦       dialog-messages.svg
+¦   ¦   ¦   ¦   ¦       dialog-ok-apply.svg
+¦   ¦   ¦   ¦   ¦       dialog-ok.svg
+¦   ¦   ¦   ¦   ¦       dialog-scripts.svg
+¦   ¦   ¦   ¦   ¦       dialog-xml-editor.svg
+¦   ¦   ¦   ¦   ¦       downindicator.svg
+¦   ¦   ¦   ¦   ¦       edit-clear-all.svg
+¦   ¦   ¦   ¦   ¦       edit-clear.svg
+¦   ¦   ¦   ¦   ¦       edit-delete.svg
+¦   ¦   ¦   ¦   ¦       edit-find.svg
+¦   ¦   ¦   ¦   ¦       go-bottom.svg
+¦   ¦   ¦   ¦   ¦       go-down.svg
+¦   ¦   ¦   ¦   ¦       go-top.svg
+¦   ¦   ¦   ¦   ¦       go-up.svg
+¦   ¦   ¦   ¦   ¦       im-user-online.svg
+¦   ¦   ¦   ¦   ¦       im-user.svg
+¦   ¦   ¦   ¦   ¦       list-add-user.svg
+¦   ¦   ¦   ¦   ¦       media-playback-pause.svg
+¦   ¦   ¦   ¦   ¦       media-playback-start.svg
+¦   ¦   ¦   ¦   ¦       media-playback-stop.svg
+¦   ¦   ¦   ¦   ¦       upindicator.svg
+¦   ¦   ¦   ¦   ¦       user-others.svg
+¦   ¦   ¦   ¦   ¦       view-refresh.svg
+¦   ¦   ¦   ¦   ¦       
+¦   ¦   ¦   ¦   +---32
+¦   ¦   ¦   ¦           dialog-cancel.svg
+¦   ¦   ¦   ¦           dialog-messages.svg
+¦   ¦   ¦   ¦           dialog-ok-apply.svg
+¦   ¦   ¦   ¦           dialog-ok.svg
+¦   ¦   ¦   ¦           edit-delete.svg
+¦   ¦   ¦   ¦           go-bottom.svg
+¦   ¦   ¦   ¦           go-down.svg
+¦   ¦   ¦   ¦           go-top.svg
+¦   ¦   ¦   ¦           go-up.svg
+¦   ¦   ¦   ¦           media-playback-pause.svg
+¦   ¦   ¦   ¦           media-playback-start.svg
+¦   ¦   ¦   ¦           media-playback-stop.svg
+¦   ¦   ¦   ¦           view-refresh.svg
+¦   ¦   ¦   ¦           
+¦   ¦   ¦   +---apps
+¦   ¦   ¦   ¦   +---48
+¦   ¦   ¦   ¦           internet-web-browser.svg
+¦   ¦   ¦   ¦           
+¦   ¦   ¦   +---status
+¦   ¦   ¦       +---16
+¦   ¦   ¦       ¦       mic-on.svg
+¦   ¦   ¦       ¦       
+¦   ¦   ¦       +---22
+¦   ¦   ¦               mic-on.svg
+¦   ¦   ¦               
+¦   ¦   +---okjbreeze-dark
+¦   ¦       ¦   index.theme
+¦   ¦       ¦   
+¦   ¦       +---actions
+¦   ¦       ¦   +---16
+¦   ¦       ¦   ¦       dialog-align-and-distribute.svg
+¦   ¦       ¦   ¦       dialog-cancel.svg
+¦   ¦       ¦   ¦       dialog-close.svg
+¦   ¦       ¦   ¦       dialog-fill-and-stroke.svg
+¦   ¦       ¦   ¦       dialog-filters.svg
+¦   ¦       ¦   ¦       dialog-icon-preview.svg
+¦   ¦       ¦   ¦       dialog-input-devices.svg
+¦   ¦       ¦   ¦       dialog-layers.svg
+¦   ¦       ¦   ¦       dialog-memory.svg
+¦   ¦       ¦   ¦       dialog-messages.svg
+¦   ¦       ¦   ¦       dialog-object-properties.svg
+¦   ¦       ¦   ¦       dialog-ok-apply.svg
+¦   ¦       ¦   ¦       dialog-ok.svg
+¦   ¦       ¦   ¦       dialog-rows-and-columns.svg
+¦   ¦       ¦   ¦       dialog-scripts.svg
+¦   ¦       ¦   ¦       dialog-text-and-font.svg
+¦   ¦       ¦   ¦       dialog-tile-clones.svg
+¦   ¦       ¦   ¦       dialog-transform.svg
+¦   ¦       ¦   ¦       dialog-xml-editor.svg
+¦   ¦       ¦   ¦       edit-clear-all.svg
+¦   ¦       ¦   ¦       edit-clear.svg
+¦   ¦       ¦   ¦       edit-delete.svg
+¦   ¦       ¦   ¦       edit-find.svg
+¦   ¦       ¦   ¦       go-bottom.svg
+¦   ¦       ¦   ¦       go-down.svg
+¦   ¦       ¦   ¦       go-top.svg
+¦   ¦       ¦   ¦       go-up.svg
+¦   ¦       ¦   ¦       im-user-online.svg
+¦   ¦       ¦   ¦       im-user.svg
+¦   ¦       ¦   ¦       list-add-user.svg
+¦   ¦       ¦   ¦       media-playback-pause.svg
+¦   ¦       ¦   ¦       media-playback-start.svg
+¦   ¦       ¦   ¦       media-playback-stop.svg
+¦   ¦       ¦   ¦       player-volume.svg
+¦   ¦       ¦   ¦       user-others.svg
+¦   ¦       ¦   ¦       view-refresh.svg
+¦   ¦       ¦   ¦       
+¦   ¦       ¦   +---22
+¦   ¦       ¦   ¦       dialog-cancel.svg
+¦   ¦       ¦   ¦       dialog-close.svg
+¦   ¦       ¦   ¦       dialog-input-devices.svg
+¦   ¦       ¦   ¦       dialog-messages.svg
+¦   ¦       ¦   ¦       dialog-ok-apply.svg
+¦   ¦       ¦   ¦       dialog-ok.svg
+¦   ¦       ¦   ¦       dialog-scripts.svg
+¦   ¦       ¦   ¦       dialog-xml-editor.svg
+¦   ¦       ¦   ¦       downindicator.svg
+¦   ¦       ¦   ¦       edit-clear-all.svg
+¦   ¦       ¦   ¦       edit-clear.svg
+¦   ¦       ¦   ¦       edit-delete.svg
+¦   ¦       ¦   ¦       edit-find.svg
+¦   ¦       ¦   ¦       go-bottom.svg
+¦   ¦       ¦   ¦       go-down.svg
+¦   ¦       ¦   ¦       go-top.svg
+¦   ¦       ¦   ¦       go-up.svg
+¦   ¦       ¦   ¦       im-user-online.svg
+¦   ¦       ¦   ¦       im-user.svg
+¦   ¦       ¦   ¦       list-add-user.svg
+¦   ¦       ¦   ¦       media-playback-pause.svg
+¦   ¦       ¦   ¦       media-playback-start-dark.svg
+¦   ¦       ¦   ¦       media-playback-start.svg
+¦   ¦       ¦   ¦       media-playback-stop.svg
+¦   ¦       ¦   ¦       media-playlist-append.svg
+¦   ¦       ¦   ¦       upindicator.svg
+¦   ¦       ¦   ¦       user-others.svg
+¦   ¦       ¦   ¦       view-refresh.svg
+¦   ¦       ¦   ¦       
+¦   ¦       ¦   +---32
+¦   ¦       ¦           dialog-cancel.svg
+¦   ¦       ¦           dialog-messages.svg
+¦   ¦       ¦           dialog-ok-apply.svg
+¦   ¦       ¦           dialog-ok.svg
+¦   ¦       ¦           edit-delete.svg
+¦   ¦       ¦           go-bottom.svg
+¦   ¦       ¦           go-down.svg
+¦   ¦       ¦           go-top.svg
+¦   ¦       ¦           go-up.svg
+¦   ¦       ¦           media-playback-pause.svg
+¦   ¦       ¦           media-playback-start.svg
+¦   ¦       ¦           media-playback-stop.svg
+¦   ¦       ¦           
+¦   ¦       +---apps
+¦   ¦       ¦   +---48
+¦   ¦       ¦           internet-web-browser.svg
+¦   ¦       ¦           
+¦   ¦       +---mimetypes
+¦   ¦       ¦   +---22
+¦   ¦       ¦           application-x-cda.svg
+¦   ¦       ¦           application-zip.svg
+¦   ¦       ¦           video-mp4.svg
+¦   ¦       ¦           
+¦   ¦       +---status
+¦   ¦           +---16
+¦   ¦           ¦       mic-on.svg
+¦   ¦           ¦       
+¦   ¦           +---22
+¦   ¦                   mic-on.svg
+¦   ¦                   
+¦   +---miniz
+¦   ¦       miniz.c
+¦   ¦       miniz.h
+¦   ¦       
+¦   +---models
+¦   ¦       tablemodelbreaksongs.cpp
+¦   ¦       tablemodelbreaksongs.h
+¦   ¦       tablemodelcustomnamingpatterns.cpp
+¦   ¦       tablemodelcustomnamingpatterns.h
+¦   ¦       tablemodelhistorysingers.cpp
+¦   ¦       tablemodelhistorysingers.h
+¦   ¦       tablemodelhistorysongs.cpp
+¦   ¦       tablemodelhistorysongs.h
+¦   ¦       tablemodelkaraokesongs.cpp
+¦   ¦       tablemodelkaraokesongs.h
+¦   ¦       tablemodelkaraokesourcedirs.cpp
+¦   ¦       tablemodelkaraokesourcedirs.h
+¦   ¦       tablemodelplaylistsongs.cpp
+¦   ¦       tablemodelplaylistsongs.h
+¦   ¦       tablemodelqueuesongs.cpp
+¦   ¦       tablemodelqueuesongs.h
+¦   ¦       tablemodelrequests.cpp
+¦   ¦       tablemodelrequests.h
+¦   ¦       tablemodelrotation.cpp
+¦   ¦       tablemodelrotation.h
+¦   ¦       tablemodelsongshopsongs.cpp
+¦   ¦       tablemodelsongshopsongs.h
+¦   ¦       tableviewtooltipfilter.h
+¦   ¦       
+¦   +---runguard
+¦   ¦       runguard.cpp
+¦   ¦       runguard.h
+¦   ¦       
+¦   +---taglib
+¦       ¦   audioproperties.cpp
+¦       ¦   audioproperties.h
+¦       ¦   fileref.cpp
+¦       ¦   fileref.h
+¦       ¦   tag.cpp
+¦       ¦   tag.h
+¦       ¦   taglib_config.h
+¦       ¦   taglib_export.h
+¦       ¦   tagunion.cpp
+¦       ¦   tagunion.h
+¦       ¦   tagutils.cpp
+¦       ¦   tagutils.h
+¦       ¦   
+¦       +---ape
+¦       ¦       ape-tag-format.txt
+¦       ¦       apefile.cpp
+¦       ¦       apefile.h
+¦       ¦       apefooter.cpp
+¦       ¦       apefooter.h
+¦       ¦       apeitem.cpp
+¦       ¦       apeitem.h
+¦       ¦       apeproperties.cpp
+¦       ¦       apeproperties.h
+¦       ¦       apetag.cpp
+¦       ¦       apetag.h
+¦       ¦       
+¦       +---asf
+¦       ¦       asfattribute.cpp
+¦       ¦       asfattribute.h
+¦       ¦       asffile.cpp
+¦       ¦       asffile.h
+¦       ¦       asfpicture.cpp
+¦       ¦       asfpicture.h
+¦       ¦       asfproperties.cpp
+¦       ¦       asfproperties.h
+¦       ¦       asftag.cpp
+¦       ¦       asftag.h
+¦       ¦       asfutils.h
+¦       ¦       
+¦       +---CMakeFiles
+¦       ¦   ¦   CMakeDirectoryInformation.cmake
+¦       ¦   ¦   progress.marks
+¦       ¦   ¦   
+¦       ¦   +---tag.dir
+¦       ¦           build.make
+¦       ¦           cmake_clean.cmake
+¦       ¦           cmake_clean_target.cmake
+¦       ¦           CXX.includecache
+¦       ¦           depend.internal
+¦       ¦           depend.make
+¦       ¦           DependInfo.cmake
+¦       ¦           flags.make
+¦       ¦           link.txt
+¦       ¦           progress.make
+¦       ¦           
+¦       +---flac
+¦       ¦       flacfile.cpp
+¦       ¦       flacfile.h
+¦       ¦       flacmetadatablock.cpp
+¦       ¦       flacmetadatablock.h
+¦       ¦       flacpicture.cpp
+¦       ¦       flacpicture.h
+¦       ¦       flacproperties.cpp
+¦       ¦       flacproperties.h
+¦       ¦       flacunknownmetadatablock.cpp
+¦       ¦       flacunknownmetadatablock.h
+¦       ¦       
+¦       +---it
+¦       ¦       itfile.cpp
+¦       ¦       itfile.h
+¦       ¦       itproperties.cpp
+¦       ¦       itproperties.h
+¦       ¦       
+¦       +---mod
+¦       ¦       modfile.cpp
+¦       ¦       modfile.h
+¦       ¦       modfilebase.cpp
+¦       ¦       modfilebase.h
+¦       ¦       modfileprivate.h
+¦       ¦       modproperties.cpp
+¦       ¦       modproperties.h
+¦       ¦       modtag.cpp
+¦       ¦       modtag.h
+¦       ¦       
+¦       +---mp4
+¦       ¦       mp4atom.cpp
+¦       ¦       mp4atom.h
+¦       ¦       mp4coverart.cpp
+¦       ¦       mp4coverart.h
+¦       ¦       mp4file.cpp
+¦       ¦       mp4file.h
+¦       ¦       mp4item.cpp
+¦       ¦       mp4item.h
+¦       ¦       mp4properties.cpp
+¦       ¦       mp4properties.h
+¦       ¦       mp4tag.cpp
+¦       ¦       mp4tag.h
+¦       ¦       
+¦       +---mpc
+¦       ¦       mpcfile.cpp
+¦       ¦       mpcfile.h
+¦       ¦       mpcproperties.cpp
+¦       ¦       mpcproperties.h
+¦       ¦       
+¦       +---mpeg
+¦       ¦   ¦   mpegfile.cpp
+¦       ¦   ¦   mpegfile.h
+¦       ¦   ¦   mpegheader.cpp
+¦       ¦   ¦   mpegheader.h
+¦       ¦   ¦   mpegproperties.cpp
+¦       ¦   ¦   mpegproperties.h
+¦       ¦   ¦   mpegutils.h
+¦       ¦   ¦   xingheader.cpp
+¦       ¦   ¦   xingheader.h
+¦       ¦   ¦   
+¦       ¦   +---id3v1
+¦       ¦   ¦       id3v1genres.cpp
+¦       ¦   ¦       id3v1genres.h
+¦       ¦   ¦       id3v1tag.cpp
+¦       ¦   ¦       id3v1tag.h
+¦       ¦   ¦       
+¦       ¦   +---id3v2
+¦       ¦       ¦   id3v2.2.0.txt
+¦       ¦       ¦   id3v2.3.0.txt
+¦       ¦       ¦   id3v2.4.0-frames.txt
+¦       ¦       ¦   id3v2.4.0-structure.txt
+¦       ¦       ¦   id3v2extendedheader.cpp
+¦       ¦       ¦   id3v2extendedheader.h
+¦       ¦       ¦   id3v2footer.cpp
+¦       ¦       ¦   id3v2footer.h
+¦       ¦       ¦   id3v2frame.cpp
+¦       ¦       ¦   id3v2frame.h
+¦       ¦       ¦   id3v2framefactory.cpp
+¦       ¦       ¦   id3v2framefactory.h
+¦       ¦       ¦   id3v2header.cpp
+¦       ¦       ¦   id3v2header.h
+¦       ¦       ¦   id3v2synchdata.cpp
+¦       ¦       ¦   id3v2synchdata.h
+¦       ¦       ¦   id3v2tag.cpp
+¦       ¦       ¦   id3v2tag.h
+¦       ¦       ¦   
+¦       ¦       +---frames
+¦       ¦               attachedpictureframe.cpp
+¦       ¦               attachedpictureframe.h
+¦       ¦               chapterframe.cpp
+¦       ¦               chapterframe.h
+¦       ¦               commentsframe.cpp
+¦       ¦               commentsframe.h
+¦       ¦               eventtimingcodesframe.cpp
+¦       ¦               eventtimingcodesframe.h
+¦       ¦               generalencapsulatedobjectframe.cpp
+¦       ¦               generalencapsulatedobjectframe.h
+¦       ¦               ownershipframe.cpp
+¦       ¦               ownershipframe.h
+¦       ¦               podcastframe.cpp
+¦       ¦               podcastframe.h
+¦       ¦               popularimeterframe.cpp
+¦       ¦               popularimeterframe.h
+¦       ¦               privateframe.cpp
+¦       ¦               privateframe.h
+¦       ¦               relativevolumeframe.cpp
+¦       ¦               relativevolumeframe.h
+¦       ¦               synchronizedlyricsframe.cpp
+¦       ¦               synchronizedlyricsframe.h
+¦       ¦               tableofcontentsframe.cpp
+¦       ¦               tableofcontentsframe.h
+¦       ¦               textidentificationframe.cpp
+¦       ¦               textidentificationframe.h
+¦       ¦               uniquefileidentifierframe.cpp
+¦       ¦               uniquefileidentifierframe.h
+¦       ¦               unknownframe.cpp
+¦       ¦               unknownframe.h
+¦       ¦               unsynchronizedlyricsframe.cpp
+¦       ¦               unsynchronizedlyricsframe.h
+¦       ¦               urllinkframe.cpp
+¦       ¦               urllinkframe.h
+¦       ¦               
+¦       +---ogg
+¦       ¦   ¦   oggfile.cpp
+¦       ¦   ¦   oggfile.h
+¦       ¦   ¦   oggpage.cpp
+¦       ¦   ¦   oggpage.h
+¦       ¦   ¦   oggpageheader.cpp
+¦       ¦   ¦   oggpageheader.h
+¦       ¦   ¦   xiphcomment.cpp
+¦       ¦   ¦   xiphcomment.h
+¦       ¦   ¦   
+¦       ¦   +---flac
+¦       ¦   ¦       oggflacfile.cpp
+¦       ¦   ¦       oggflacfile.h
+¦       ¦   ¦       
+¦       ¦   +---opus
+¦       ¦   ¦       opusfile.cpp
+¦       ¦   ¦       opusfile.h
+¦       ¦   ¦       opusproperties.cpp
+¦       ¦   ¦       opusproperties.h
+¦       ¦   ¦       
+¦       ¦   +---speex
+¦       ¦   ¦       speexfile.cpp
+¦       ¦   ¦       speexfile.h
+¦       ¦   ¦       speexproperties.cpp
+¦       ¦   ¦       speexproperties.h
+¦       ¦   ¦       
+¦       ¦   +---vorbis
+¦       ¦           vorbisfile.cpp
+¦       ¦           vorbisfile.h
+¦       ¦           vorbisproperties.cpp
+¦       ¦           vorbisproperties.h
+¦       ¦           
+¦       +---riff
+¦       ¦   ¦   rifffile.cpp
+¦       ¦   ¦   rifffile.h
+¦       ¦   ¦   riffutils.h
+¦       ¦   ¦   
+¦       ¦   +---aiff
+¦       ¦   ¦       aifffile.cpp
+¦       ¦   ¦       aifffile.h
+¦       ¦   ¦       aiffproperties.cpp
+¦       ¦   ¦       aiffproperties.h
+¦       ¦   ¦       
+¦       ¦   +---wav
+¦       ¦           infotag.cpp
+¦       ¦           infotag.h
+¦       ¦           wavfile.cpp
+¦       ¦           wavfile.h
+¦       ¦           wavproperties.cpp
+¦       ¦           wavproperties.h
+¦       ¦           
+¦       +---s3m
+¦       ¦       s3mfile.cpp
+¦       ¦       s3mfile.h
+¦       ¦       s3mproperties.cpp
+¦       ¦       s3mproperties.h
+¦       ¦       
+¦       +---toolkit
+¦       ¦       taglib.h
+¦       ¦       tbytevector.cpp
+¦       ¦       tbytevector.h
+¦       ¦       tbytevectorlist.cpp
+¦       ¦       tbytevectorlist.h
+¦       ¦       tbytevectorstream.cpp
+¦       ¦       tbytevectorstream.h
+¦       ¦       tdebug.cpp
+¦       ¦       tdebug.h
+¦       ¦       tdebuglistener.cpp
+¦       ¦       tdebuglistener.h
+¦       ¦       tfile.cpp
+¦       ¦       tfile.h
+¦       ¦       tfilestream.cpp
+¦       ¦       tfilestream.h
+¦       ¦       tiostream.cpp
+¦       ¦       tiostream.h
+¦       ¦       tlist.h
+¦       ¦       tlist.tcc
+¦       ¦       tmap.h
+¦       ¦       tmap.tcc
+¦       ¦       tpropertymap.cpp
+¦       ¦       tpropertymap.h
+¦       ¦       trefcounter.cpp
+¦       ¦       trefcounter.h
+¦       ¦       tstring.cpp
+¦       ¦       tstring.h
+¦       ¦       tstringlist.cpp
+¦       ¦       tstringlist.h
+¦       ¦       tutils.h
+¦       ¦       tzlib.cpp
+¦       ¦       tzlib.h
+¦       ¦       unicode.cpp
+¦       ¦       unicode.h
+¦       ¦       
+¦       +---trueaudio
+¦       ¦       trueaudiofile.cpp
+¦       ¦       trueaudiofile.h
+¦       ¦       trueaudioproperties.cpp
+¦       ¦       trueaudioproperties.h
+¦       ¦       
+¦       +---wavpack
+¦       ¦       wavpackfile.cpp
+¦       ¦       wavpackfile.h
+¦       ¦       wavpackproperties.cpp
+¦       ¦       wavpackproperties.h
+¦       ¦       
+¦       +---xm
+¦               xmfile.cpp
+¦               xmfile.h
+¦               xmproperties.cpp
+¦               xmproperties.h
+¦               
++---SupaTraxx-Karaoke
+¦       README.md
+¦       
++---travis
+        before_install.sh
+        build.sh
+        dmgbkg.png
+        install.sh
+        openkjdmg.json
+        

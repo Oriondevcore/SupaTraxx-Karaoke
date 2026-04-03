@@ -1,0 +1,10 @@
+#ifndef OKJVERSION_H
+#define OKJVERSION_H
+
+#define OKJ_VERSION_MAJOR 1
+#define OKJ_VERSION_MINOR 0
+#define OKJ_VERSION_BUILD 0
+#define OKJ_VERSION_STRING "1.0.0 (SupaTraxx Karaoke^)"
+#define OKJ_VERSION_BRANCH "stable"
+
+#endif //OKJVERSION_H
